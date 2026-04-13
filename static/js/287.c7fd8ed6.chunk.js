@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunkgather=globalThis.webpackChunkgather||[]).push([[287],{287(e){e.exports=import("https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.module.js")}}]);
+//# sourceMappingURL=287.c7fd8ed6.chunk.js.map
